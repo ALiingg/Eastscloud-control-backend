@@ -9,10 +9,10 @@
         <version>3.0.20</version>
     </parent>
 
-    <artifactId>e3plus-integration-gpt-service</artifactId>
+    <artifactId>eastscloud-control-backend</artifactId>
     <packaging>jar</packaging>
 
-    <name>e3plus-integration-gpt-service</name>
+    <name>eastscloud-control-backend</name>
     <url>http://maven.apache.org</url>
 
     <properties>
